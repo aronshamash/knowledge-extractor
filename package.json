@@ -20,7 +20,7 @@
     "interview"
   ],
   "author": "Aron Shamash (Killawot Limited)",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "dependencies": {
     "@anthropic-ai/bedrock-sdk": "^0.28.1",
     "@anthropic-ai/sdk": "^0.39.0",
